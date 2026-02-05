@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/light/style.css"/>
+    <title>Portal de Notícias</title>
+</head>
+<body>
+    <header>
+        <nav id="nav-primaria">
+            <ul>
+                <li><i class="ph-light ph-list"></i></li>
+                <li><h1 class="roboto-bold">Tech News</h1></li>
+                <li><i class="ph-light ph-magnifying-glass"></i></li>
+            </ul>
+        </nav>
+        <nav id="nav-secundaria">
+            <ul>
+                <li><i class="ph-light ph-coins"></i>Blockchain</li>
+                <li><i class="ph-light ph-file-js"></i>Javascript</li>
+                <li><i class="ph-light ph-file-py"></i>Python</li>
+                <li><i class="ph-light ph-atom"></i>React</li>
+                <li><i class="ph-light ph-graph"></i>Node.js</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="conteudo-principal">
+            <article style="grid-area: A;     
+                    background-image: url('https://pbs.twimg.com/media/HAEh0flWAAE55EV?format=jpg&name=large');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">Ethereum 2.0 entra em fase final</h2>
+                    <p>Upgrade promete 100x mais velocidade nas transações</p>
+                </div>
+            </article>
+            <article style="grid-area: B;     
+                    background-image: url('https://pbs.twimg.com/media/G-VuokvW0AEesKq?format=jpg&name=large');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">React 19 com Server Components</h2>
+                    <p>Nova arquitetura reduz bundle em 40%</p>
+                </div>
+            </article>
+            <article style="grid-area: C;     
+                    background-image: url('https://pbs.twimg.com/media/G-UCwVnWAAAKJFH?format=jpg&name=900x900');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">FastAPI supera Flask em performance</h2>
+                    <p>Framework Python é 3x mais rápido em APIs</p>
+                </div>
+            </article>
+            <article style="grid-area: D;     
+                    background-image: url('https://pbs.twimg.com/media/G-VvYuSWcAAcUnS?format=jpg&name=large');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">Node.js 22 com melhorias nativas</h2>
+                    <p>Performance ganha 20% com novo V8 engine</p>
+                </div>
+            </article>
+            <article style="grid-area: E;     
+                    background-image: url('https://pbs.twimg.com/media/G8YcpN0WgAEkfSn?format=jpg&name=large');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">Solidity 0.9 para smart contracts</h2>
+                    <p>Nova versão otimiza gas em 25%</p>
+                </div>
+            </article>
+        </section>
+
+        <hr class="divisor">
+
+        <span style="padding: 5px; display: flex; align-items: center; font-size: small; color: var(--cor-texto-secundaria);"><i class="ph-light ph-calendar-dots" style="margin-right: 5px;"></i>Mais lidas da semana</span>
+        <section id="mais-lidas-semana">
+            <article style="grid-area: A; 
+                    background-image: url('https://pbs.twimg.com/media/G8SkeE6W4AkVNwn?format=jpg&name=900x900');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">Vite substitui Webpack</h2>
+                    <p>Builds 10x mais rápidos para React/Vue</p>
+                </div>
+            </article>
+            <article style="grid-area: B; 
+                    background-image: url('https://pbs.twimg.com/media/G8Sk1Y3WoAAIme_?format=jpg&name=large');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">Next.js 15 lançado</h2>
+                    <p>Turbopack agora estável em produção</p>
+                </div>
+            </article>
+            <article style="grid-area: C; 
+                    background-image: url('https://pbs.twimg.com/media/G8Sk1XHXIAIedsX?format=jpg&name=medium');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">Deno 2.0 sem Node.js</h2>
+                    <p>Runtime nativo TypeScript ganha tração</p>
+                </div>
+            </article>
+            <article style="grid-area: D; 
+                    background-image: url('https://pbs.twimg.com/media/G7Xo9wKX0AA3d-K?format=jpg&name=4096x4096');
+                    background-size: cover;
+                    background-position: center;">
+                <div>
+                    <h2 class="roboto-bold">Rust para blockchain</h2>
+                    <p>Solana usa Rust e quebra recordes TPS</p>
+                </div>
+            </article>    
+        </section>
+
+        <section id="destaques">
+            <div>
+                <hr class="divisor">
+                <article>
+                    <div>
+                        <span><i class="ph-light ph-sparkle" style="margin-right: 5px;"></i>Inteligência Artificial</span>
+                        <h2 class="roboto-bold">Llama 3 supera GPT-4 em benchmarks</h2>
+                        <p>Modelo open-source roda localmente em GPUs comuns</p>
+                    </div>
+                    <figure>
+                        <img src="https://pbs.twimg.com/media/HAK7NIjWMAAe46V?format=jpg&name=large" alt="Llama 3 AI">
+                    </figure>
+                </article>
+
+                <article>
+                    <div>
+                        <span><i class="ph-light ph-flask" style="margin-right: 5px;"></i>Descoberta Científica</span>
+                        <h2 class="roboto-bold">Quantum Computing atinge 100 qubits</h2>
+                        <p>IBM quebra barreira para computação prática</p>
+                    </div>
+                    <figure>
+                        <img src="https://pbs.twimg.com/media/HAK7NIjWMAAe46V?format=jpg&name=large" alt="Quantum Computing">
+                    </figure>
+                </article>
+                <article>
+                    <div>
+                        <span><i class="ph-light ph-rocket" style="margin-right: 5px;"></i>Tecnologia Espacial</span>
+                        <h2 class="roboto-bold">Starlink atinge 5 milhões usuários</h2>
+                        <p>Internet global agora cobre 99% do planeta</p>
+                    </div>
+                    <figure>
+                        <img src="https://pbs.twimg.com/media/HAK7NIjWMAAe46V?format=jpg&name=large" alt="Starlink">
+                    </figure>
+                </article>
+                <article>
+                    <div>
+                        <span><i class="ph-light ph-leaf" style="margin-right: 5px;"></i>Sustentabilidade</span>
+                        <h2 class="roboto-bold">Google atinge carbono zero</h2>
+                        <p>Data centers 100% energia renovável</p>
+                    </div>
+                    <figure>
+                        <img src="https://pbs.twimg.com/media/HAK7NIjWMAAe46V?format=jpg&name=large" alt="Google Carbono Zero">
+                    </figure>
+                </article>
+            </div>
+            <aside>
+                <hr class="divisor">
+                <article></article>
+                <article>
+                    <div>
+                        <h3 class="roboto-bold">Salários Dev sobem 18% em 2025</h3>
+                    </div>
+                    <figure>
+                        <img src="images/abstrato-1.jpg" alt="Salários Dev">
+                    </figure>
+                </article>
+                <article>
+                    <div>
+                        <h3 class="roboto-bold">TypeScript 5.4 otimiza builds</h3>
+                    </div>
+                    <figure>
+                        <img src="images/abstrato-1.jpg" alt="TypeScript">
+                    </figure>
+                </article>
+                <article>
+                    <div>
+                        <h3 class="roboto-bold">Bun supera Node.js em velocidade</h3>
+                    </div>
+                    <figure>
+                        <img src="images/abstrato-1.jpg" alt="Bun JS">
+                    </figure>
+                </article>
+                <article>
+                    <div>
+                        <h3 class="roboto-bold">WebAssembly 2.0 em produção</h3>
+                    </div>
+                    <figure>
+                        <img src="images/abstrato-1.jpg" alt="WebAssembly">
+                    </figure>
+                </article>
+            </aside>
+        </section>
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>

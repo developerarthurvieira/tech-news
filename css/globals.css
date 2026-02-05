@@ -1,0 +1,11 @@
+/*arquivo css com as variáveis globais do projeto*/
+:root{
+    --cor-primaria-clara: #000000;
+    
+    --cor-fundo-clara: #FFFFFF;
+    --cor-fundo-grey-scale: #F5F5F5;
+    --cor-borda-grey-scale: #F5F5F5;
+
+    --cor-texto-primaria: #121111;
+    --cor-texto-secundaria: #808080;
+}
