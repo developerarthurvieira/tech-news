@@ -6,7 +6,7 @@
 
 <br>
 
-<img src="images/preview.png;">
+<img src="images/preview.png">
 
 
 ## Sobre o projeto
